@@ -1,0 +1,15 @@
+# CV and personal documents
+*.pdf
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Editor directories and files
+.vscode/*
+__pycache__/
+
